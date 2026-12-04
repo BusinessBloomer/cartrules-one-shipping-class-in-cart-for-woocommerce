@@ -4,7 +4,7 @@ Tags: woocommerce, cart, shipping class, restrict cart, checkout
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,6 +67,9 @@ No, the restriction only applies to the storefront cart. Orders added or changed
 3. Go to WooCommerce > Settings > CartRules > One Shipping Class in Cart to turn the restriction on and choose what should happen.
 
 == Changelog ==
+
+= 1.0.6 =
+* Added the plugin homepage link.
 
 = 1.0.5 =
 * Tested with WooCommerce 11.3 and WordPress 7.1.
