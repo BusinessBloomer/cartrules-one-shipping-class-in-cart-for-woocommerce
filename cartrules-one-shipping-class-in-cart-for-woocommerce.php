@@ -1,8 +1,9 @@
 <?php
 /**
  * Plugin Name:          CartRules One Shipping Class in Cart for WooCommerce
+ * Plugin URI:           https://cartrules.com/product/cartrules-one-shipping-class-in-cart-for-woocommerce/
  * Description:          Restrict the WooCommerce cart to products from a single shipping class at a time.
- * Version:              1.0.5
+ * Version:              1.0.6
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
